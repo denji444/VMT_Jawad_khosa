@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unique - Premium Car Rental (Variant 3)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .text-stroke-black {
+            -webkit-text-stroke: 2px black;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen bg-white text-black font-sans overflow-x-hidden selection:bg-red-600 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-sm border-b-4 border-red-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <div class="flex items-center gap-2">
+                    <span class="text-3xl font-black italic tracking-tighter uppercase">Unique<span
+                            class="text-red-600">.</span></span>
+                </div>
+
+                <div class="hidden md:flex items-center gap-12">
+                    <a href="#"
+                        class="text-lg font-bold uppercase tracking-wider hover:text-red-600 transition-colors">Cars</a>
+                    <a href="#"
+                        class="text-lg font-bold uppercase tracking-wider hover:text-red-600 transition-colors">About</a>
+                    <a href="#"
+                        class="text-lg font-bold uppercase tracking-wider hover:text-red-600 transition-colors">Service</a>
+                </div>
+
+                <div class="hidden md:flex items-center gap-4">
+                    <button
+                        class="px-8 py-3 bg-black text-white text-sm font-black uppercase tracking-widest hover:bg-red-600 transition-colors skew-x-[-10deg]">
+                        <span class="block skew-x-[10deg]">Get App</span>
+                    </button>
+                </div>
+
+                <button class="md:hidden p-2">
+                    <i data-lucide="menu" class="w-8 h-8"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-40 pb-32 px-4 overflow-hidden bg-gray-100">
+        <div class="absolute top-0 right-0 w-2/3 h-full bg-red-600 skew-x-[-20deg] translate-x-1/3"></div>
+
+        <div class="max-w-7xl mx-auto relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div
+                    class="inline-block px-4 py-2 bg-black text-white font-bold uppercase tracking-widest text-xs mb-4">
+                    Premium Car Rental
+                </div>
+                <h1 class="text-6xl sm:text-8xl font-black uppercase leading-[0.9] italic">
+                    Drive <br />
+                    The <br />
+                    <span class="text-white text-stroke-black">Legend</span>
+                </h1>
+                <p class="text-xl font-medium text-gray-800 max-w-md border-l-4 border-black pl-6 py-2">
+                    Don't just drive. Experience the thrill of the world's most powerful machines.
+                </p>
+                <div class="flex flex-wrap gap-6 pt-4">
+                    <button
+                        class="px-10 py-5 bg-red-600 text-white font-black uppercase tracking-widest hover:bg-black transition-colors shadow-lg shadow-red-600/30">
+                        Choose Car
+                    </button>
+                    <button
+                        class="px-10 py-5 bg-white border-2 border-black text-black font-black uppercase tracking-widest hover:bg-black hover:text-white transition-colors">
+                        View Video
+                    </button>
+                </div>
+            </div>
+
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&q=80&w=1000"
+                    alt="Sports Car"
+                    class="w-full h-auto drop-shadow-2xl transform hover:scale-105 transition-transform duration-500" />
+                <div
+                    class="absolute -bottom-10 -left-10 bg-black text-white p-8 skew-x-[-10deg] shadow-2xl hidden sm:block">
+                    <div class="skew-x-[10deg]">
+                        <p class="text-red-600 font-black uppercase text-sm mb-1">Daily Rate</p>
+                        <p class="text-4xl font-black">$1,200</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-black text-white py-20 -skew-y-3 relative z-20 mt-[-50px]">
+        <div class="skew-y-3 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+                <div class="space-y-2">
+                    <p class="text-5xl font-black text-red-600">350</p>
+                    <p class="text-sm font-bold uppercase tracking-widest text-gray-400">Top Speed <span
+                            class="text-white">km/h</span></p>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-5xl font-black text-red-600">2.8</p>
+                    <p class="text-sm font-bold uppercase tracking-widest text-gray-400">0-100 km/h <span
+                            class="text-white">sec</span></p>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-5xl font-black text-red-600">V12</p>
+                    <p class="text-sm font-bold uppercase tracking-widest text-gray-400">Engine <span
+                            class="text-white">Turbo</span></p>
+                </div>
+                <div class="space-y-2">
+                    <p class="text-5xl font-black text-red-600">780</p>
+                    <p class="text-sm font-bold uppercase tracking-widest text-gray-400">Power <span
+                            class="text-white">HP</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Grid -->
+    <section class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-16">
+                <h2 class="text-5xl sm:text-7xl font-black uppercase italic">
+                    The <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-800">Fleet</span>
+                </h2>
+                <div class="hidden md:flex gap-4">
+                    <button
+                        class="w-12 h-12 border-2 border-black flex items-center justify-center hover:bg-black hover:text-white transition-colors">
+                        <i data-lucide="arrow-right" class="w-5 h-5 rotate-180"></i>
+                    </button>
+                    <button
+                        class="w-12 h-12 bg-black text-white flex items-center justify-center hover:bg-red-600 border-2 border-black hover:border-red-600 transition-colors">
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Car 1 -->
+                <div class="group cursor-pointer">
+                    <div
+                        class="relative overflow-hidden bg-gray-100 aspect-[4/3] mb-6 border-b-4 border-transparent group-hover:border-red-600 transition-all">
+                        <img src="https://images.unsplash.com/photo-1592750475338-9e906c657640?auto=format&fit=crop&q=80&w=800"
+                            alt="Ferrari F8"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500 grayscale group-hover:grayscale-0" />
+                        <div
+                            class="absolute top-0 right-0 bg-red-600 text-white px-4 py-2 font-black uppercase text-sm transform translate-x-full group-hover:translate-x-0 transition-transform duration-300">
+                            Book Now
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-black uppercase italic mb-1">Ferrari F8</h3>
+                    <p class="text-gray-500 font-medium">Starting at $900/day</p>
+                </div>
+                <!-- Car 2 -->
+                <div class="group cursor-pointer">
+                    <div
+                        class="relative overflow-hidden bg-gray-100 aspect-[4/3] mb-6 border-b-4 border-transparent group-hover:border-red-600 transition-all">
+                        <img src="https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&q=80&w=800"
+                            alt="McLaren 720S"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500 grayscale group-hover:grayscale-0" />
+                        <div
+                            class="absolute top-0 right-0 bg-red-600 text-white px-4 py-2 font-black uppercase text-sm transform translate-x-full group-hover:translate-x-0 transition-transform duration-300">
+                            Book Now
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-black uppercase italic mb-1">McLaren 720S</h3>
+                    <p class="text-gray-500 font-medium">Starting at $900/day</p>
+                </div>
+                <!-- Car 3 -->
+                <div class="group cursor-pointer">
+                    <div
+                        class="relative overflow-hidden bg-gray-100 aspect-[4/3] mb-6 border-b-4 border-transparent group-hover:border-red-600 transition-all">
+                        <img src="https://images.unsplash.com/photo-1503376763036-066120622c74?auto=format&fit=crop&q=80&w=800"
+                            alt="Porsche GT3 RS"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500 grayscale group-hover:grayscale-0" />
+                        <div
+                            class="absolute top-0 right-0 bg-red-600 text-white px-4 py-2 font-black uppercase text-sm transform translate-x-full group-hover:translate-x-0 transition-transform duration-300">
+                            Book Now
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-black uppercase italic mb-1">Porsche GT3 RS</h3>
+                    <p class="text-gray-500 font-medium">Starting at $900/day</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Section -->
+    <section class="py-20 bg-gray-900 text-white overflow-hidden relative">
+        <div
+            class="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1 relative">
+                    <div class="absolute inset-0 bg-red-600 blur-[100px] opacity-20"></div>
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800"
+                        alt="App"
+                        class="relative mx-auto w-72 rotate-[-10deg] drop-shadow-2xl border-4 border-gray-800 rounded-[3rem]" />
+                </div>
+                <div class="order-1 lg:order-2 space-y-8">
+                    <h2 class="text-5xl sm:text-7xl font-black uppercase italic leading-none">
+                        Control <br />
+                        <span class="text-red-600">Power</span>
+                    </h2>
+                    <p class="text-xl text-gray-400 max-w-md">
+                        Download the app. Choose your beast. Conquer the road. It's that simple.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button
+                            class="px-8 py-4 bg-white text-black font-black uppercase tracking-widest hover:bg-red-600 hover:text-white transition-colors flex items-center justify-center gap-3">
+                            <i data-lucide="zap" class="w-5 h-5"></i> App Store
+                        </button>
+                        <button
+                            class="px-8 py-4 border-2 border-white text-white font-black uppercase tracking-widest hover:bg-white hover:text-black transition-colors flex items-center justify-center gap-3">
+                            <i data-lucide="play" class="w-5 h-5"></i> Google Play
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white pt-24 pb-12 border-t-8 border-red-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-12 mb-16">
+                <div>
+                    <span class="text-4xl font-black italic tracking-tighter uppercase">Unique<span
+                            class="text-red-600">.</span></span>
+                    <p class="mt-4 text-gray-500 max-w-xs">
+                        Premium car rental service for those who demand excellence.
+                    </p>
+                </div>
+                <div class="flex gap-8">
+                    <a href="#"
+                        class="text-gray-500 hover:text-red-600 font-bold uppercase tracking-wider transition-colors">Instagram</a>
+                    <a href="#"
+                        class="text-gray-500 hover:text-red-600 font-bold uppercase tracking-wider transition-colors">Twitter</a>
+                    <a href="#"
+                        class="text-gray-500 hover:text-red-600 font-bold uppercase tracking-wider transition-colors">Facebook</a>
+                    <a href="#"
+                        class="text-gray-500 hover:text-red-600 font-bold uppercase tracking-wider transition-colors">YouTube</a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-gray-800 pt-12">
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest mb-6 text-red-600">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">About</a>
+                        </li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">Careers</a>
+                        </li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">Press</a>
+                        </li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">Blog</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest mb-6 text-red-600">Support</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">Help
+                                Center</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">Terms</a>
+                        </li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">Privacy</a>
+                        </li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest mb-6 text-red-600">Fleet</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">Sports</a>
+                        </li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">Luxury</a>
+                        </li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">SUV</a>
+                        </li>
+                        <li><a href="#"
+                                class="text-gray-400 hover:text-white transition-colors font-medium">Electric</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest mb-6 text-red-600">Locations</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">New
+                                York</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">Los
+                                Angeles</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">Miami</a>
+                        </li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors font-medium">Las
+                                Vegas</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
